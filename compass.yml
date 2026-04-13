@@ -1,0 +1,17 @@
+name: orderforms-nexus_cart
+id: ari:cloud:compass:d4b84600-18fa-41d5-8dde-ad7154fdcf91:component/88049ab3-f6ec-4ab8-87b1-009d0d5136fb/bb2a5621-72ff-46b8-b216-323b80b20631
+description: null
+configVersion: 1
+typeId: UI_ELEMENT
+ownerId: ari:cloud:identity::team/706aa507-4afd-41eb-8d76-d36485fe8efa
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/Azereon/orderforms-nexus_cart
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
